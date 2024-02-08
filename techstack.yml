@@ -1,0 +1,170 @@
+repo_name: redoper1/db-extractor-mssql
+report_id: caaa392fabbe336bfffa893b81a9fca1
+version: 0.1
+repo_type: Public
+timestamp: '2024-02-08T20:04:43+00:00'
+requested_by: ondrajodas
+provider: github
+branch: master
+detected_tools_count: 13
+tools:
+- name: PHP
+  description: A popular general-purpose scripting language that is especially suited
+    to web development
+  website_url: http://www.php.net/
+  open_source: true
+  hosted_saas: false
+  category: Languages & Frameworks
+  sub_category: Languages
+  image_url: https://img.stackshare.io/service/991/hwUcGZ41_400x400.jpg
+  detection_source_url: https://github.com/redoper1/db-extractor-mssql
+  detection_source: Repo Metadata
+- name: Microsoft SQL Server
+  description: A relational database management system developed by Microsoft
+  website_url: http://microsoft.com/sqlserver
+  open_source: false
+  hosted_saas: false
+  category: Data Stores
+  sub_category: Databases
+  image_url: https://img.stackshare.io/service/1027/sql_server.png
+  detection_source_url: https://github.com/redoper1/db-extractor-mssql/blob/master/docker-compose.yml
+  detection_source: docker-compose.yml
+  last_updated_by: pivnicek
+  last_updated_on: 2018-05-17 10:33:22.000000000 Z
+- name: Composer
+  description: Dependency Manager for PHP
+  website_url: https://getcomposer.org/
+  license: MIT
+  open_source: true
+  hosted_saas: false
+  category: Build, Test, Deploy
+  sub_category: Package Managers
+  image_url: https://img.stackshare.io/service/1688/New_Project__65_.png
+  detection_source_url: https://github.com/redoper1/db-extractor-mssql/blob/master/Dockerfile
+  detection_source: Dockerfile
+  last_updated_by: Ondra Jodas
+  last_updated_on: 2019-12-17 13:37:27.000000000 Z
+- name: Docker
+  description: Enterprise Container Platform for High-Velocity Innovation.
+  website_url: https://www.docker.com/
+  license: Apache-2.0
+  open_source: true
+  hosted_saas: false
+  category: Build, Test, Deploy
+  sub_category: Virtual Machine Platforms & Containers
+  image_url: https://img.stackshare.io/service/586/n4u37v9t_400x400.png
+  detection_source_url: https://github.com/redoper1/db-extractor-mssql
+  detection_source: Repo Metadata
+- name: Git
+  description: Fast, scalable, distributed revision control system
+  website_url: http://git-scm.com/
+  open_source: true
+  hosted_saas: false
+  category: Build, Test, Deploy
+  sub_category: Version Control System
+  image_url: https://img.stackshare.io/service/1046/git.png
+  detection_source_url: https://github.com/redoper1/db-extractor-mssql
+  detection_source: Repo Metadata
+- name: PHPUnit
+  description: Testing framework for PHP
+  website_url: https://phpunit.de/
+  version: 8.3.5
+  license: BSD-3-Clause
+  open_source: true
+  hosted_saas: false
+  category: Build, Test, Deploy
+  sub_category: Testing Frameworks
+  image_url: https://img.stackshare.io/service/1616/1_WsEnddd5Y4EgEHsT054kUQ.jpeg
+  detection_source_url: https://github.com/redoper1/db-extractor-mssql/blob/master/composer.lock
+  detection_source: composer.json
+  last_updated_by: Erik Zigo
+  last_updated_on: 2016-04-03 21:06:03.000000000 Z
+- name: Travis CI
+  description: A hosted continuous integration service for open source and private
+    projects
+  website_url: http://travis-ci.com/
+  open_source: false
+  hosted_saas: true
+  category: Build, Test, Deploy
+  sub_category: Continuous Integration
+  image_url: https://img.stackshare.io/service/460/Lu6cGu0z_400x400.png
+  detection_source_url: https://github.com/redoper1/db-extractor-mssql/blob/master/.travis.yml
+  detection_source: ".travis.yml"
+  last_updated_by: pivnicek
+  last_updated_on: 2018-10-01 12:10:04.000000000 Z
+- name: Shell
+  description: A shell is a text-based terminal, used for manipulating programs and
+    files. Shell scripts typically manage program execution.
+  website_url: https://en.wikipedia.org/wiki/Shell_script
+  open_source: false
+  hosted_saas: false
+  category: Languages & Frameworks
+  sub_category: Languages
+  image_url: https://img.stackshare.io/service/4631/default_c2062d40130562bdc836c13dbca02d318205a962.png
+  detection_source_url: https://github.com/redoper1/db-extractor-mssql
+  detection_source: Repo Metadata
+- name: keboola/csv
+  description: Keboola CSV reader and writer
+  package_url: https://packagist.org/keboola/csv
+  version: 1.4.2
+  open_source: false
+  hosted_saas: false
+  category: Build, Test, Deploy
+  sub_category: Package Managers
+  image_url: https://img.stackshare.io/package/packagist/image.png
+  detection_source_url: https://github.com/redoper1/db-extractor-mssql/blob/master/composer.lock
+  detection_source: composer.json
+  last_updated_by: Ondra Jodas
+  last_updated_on: 2020-01-29 14:18:22.000000000 Z
+- name: phpstan/phpstan-shim
+  description: PHPStan PHAR distribution - deprecated
+  package_url: https://packagist.org/phpstan/phpstan-shim
+  version: 0.11.16
+  open_source: false
+  hosted_saas: false
+  category: Build, Test, Deploy
+  sub_category: Package Managers
+  image_url: https://img.stackshare.io/package/packagist/image.png
+  detection_source_url: https://github.com/redoper1/db-extractor-mssql/blob/master/composer.lock
+  detection_source: composer.json
+  last_updated_by: Ondra Jodas
+  last_updated_on: 2019-09-18 12:51:40.000000000 Z
+- name: phpunit/phpunit
+  description: The PHP Unit Testing framework
+  package_url: https://packagist.org/phpunit/phpunit
+  version: 8.3.5
+  open_source: false
+  hosted_saas: false
+  category: Build, Test, Deploy
+  sub_category: Package Managers
+  image_url: https://img.stackshare.io/package/packagist/image.png
+  detection_source_url: https://github.com/redoper1/db-extractor-mssql/blob/master/composer.lock
+  detection_source: composer.json
+  last_updated_by: Ondra Jodas
+  last_updated_on: 2019-09-18 12:51:40.000000000 Z
+- name: symfony/config
+  description: Helps you find
+  package_url: https://packagist.org/symfony/config
+  version: 4.3.4
+  open_source: false
+  hosted_saas: false
+  category: Build, Test, Deploy
+  sub_category: Package Managers
+  image_url: https://img.stackshare.io/package/packagist/image.png
+  detection_source_url: https://github.com/redoper1/db-extractor-mssql/blob/master/composer.lock
+  detection_source: composer.json
+  last_updated_by: Ondra Jodas
+  last_updated_on: 2019-10-01 06:15:00.000000000 Z
+- name: symfony/process
+  description: Executes commands in sub-processes
+  package_url: https://packagist.org/symfony/process
+  version: 4.3.4
+  open_source: false
+  hosted_saas: false
+  category: Build, Test, Deploy
+  sub_category: Package Managers
+  image_url: https://img.stackshare.io/package/packagist/image.png
+  detection_source_url: https://github.com/redoper1/db-extractor-mssql/blob/master/composer.lock
+  detection_source: composer.json
+  last_updated_by: Ondra Jodas
+  last_updated_on: 2019-09-18 12:51:40.000000000 Z
